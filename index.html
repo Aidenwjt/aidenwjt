@@ -5,92 +5,49 @@
         <meta name="author" content="Aiden Taylor">
         <title>Aiden Taylor</title>
 	<link rel="stylesheet" href="styles.css">
+	<div class="site-nav" aria-label="Main navigation">
+		<a href="index.html">&lt;Home&gt;</a>
+		<a href="research.html">&lt;Research&gt;</a>
+		<a href="publications.html">&lt;Publications&gt;</a>
+		<a href="talks.html">&lt;Talks and Presentations&gt;</a>
+		<a href="teaching.html">&lt;Teaching&gt;</a>
+		<a href="mentorship.html">&lt;Mentorship Projects&gt;</a>
+	</div>
     </head>
     <body>
+	<hr>
+	<section class="home-intro">
+	  <img
+	    class="home-portrait"
+	    src="pics/Blarney.jpg"
+	  >
 
-	<h2>Aiden William James Taylor</h2>
-	<p>Master's student at the <a href="https://www.ucalgary.ca/" target="_blank">University of Calgary</a> studying Mathematics and holding a B.Sc. in Computer Science.</p>
-	<hr>
-	<p><cite>Slàinte mhath.</cite></p>
-	<div class="container">
-	 <div class="imgContainer">
-		<img src="./pics/Blarney.jpg" height=336px width=252px/>
-		<p><cite>Blarney, Ireland</cite></p>
-         </div>
-	<!--
-	 <div class="imgContainer">
-		<img src="Whiskey_Museum.jpg" height=260px width=210px/>
-		<p><cite>Dublin, Ireland</cite></p>
-         </div>
-	 <div class="imgContainer">
-		<img src="Storehouse.jpg" height=260px width=210px/>
-		<p><cite>Dublin, Ireland</cite></p>
-         </div>
-	 <div class="imgContainer">
-		<img src="Edinburgh.jpg" height=260px width=210px/>
-		<p><cite>Edinburgh, Scotland</cite></p>
-         </div>
-	-->
-	</div>
-	<hr>
-	<h3>Info</h3>
+	  <div class="home-info">
+	<h1>Aiden Taylor</h1>
+		<p>M.Sc. student at the <a href="https://www.ucalgary.ca/" target="_blank">University of Calgary</a> studying Mathematics and holding a B.Sc. in Computer Science.</p>
 	<ul>
 		<li>Email: <a href="mailto:aiden.taylor1@ucalgary.ca" target="_blank">aiden.taylor1@ucalgary.ca</a></li>
-		<li>Office: MS 372</li>
+		<li>Office: MS372</li>
 		<li>Curriculum Vitae: <a href="./cv.pdf" target="_blank">./cv.pdf</a></li>
 		<li>UCalgary Profile: <a href="https://profiles.ucalgary.ca/aiden-taylor" target="_blank">https://profiles.ucalgary.ca/aiden-taylor</a></li>
 		<li>GitHub: <a href="https://github.com/Aidenwjt" target="_blank">https://github.com/Aidenwjt</a></li>
 	</ul>
+	  </div>
+	</section>
 	<hr>
-	<h3>Academic Interests</h3>
-	<ul>
-		<li>Harmonic Analysis</li>
-		<li>Machine Learning</li>
-		<li>Numerical Analysis</li>
-		<li>Signal Processing</li>
-	</ul>
-	<hr>
-	<h3>Talks and Posters</h3>
-	<ul>
-		<li>In Preparation:</li>
-		<ul>
-		</ul>
-		<li>Past:</li>
-		<ul>
-			<li>2025 CMS Winter Meeting (Toronto, Ontario) AARMS-CMS Student Poster Session: <cite>Multiresolution Analysis and Machine Learning Methods for the Classification of Auroral Images</cite></li>
-			<li>2026 CMS Summer Meeting (Saint John, New Brunswick) AARMS-CMS Student Poster Session: <cite>Learnable Wavelet Filter Banks in Convolutional Neural Networks</cite></li>
-			<li>2026 CMS Summer Meeting (Saint John, New Brunswick) Student Research Session: <cite>Learnable Wavelet Filter Banks in Convolutional Neural Networks</cite></li>
-		</ul>
-	</ul>
-	<hr>
-	<h3>Publications</h3>
-	<ul>
-		<li>In Preparation:</li>
-		<ul>
-		</ul>
-	</ul>
-	<hr>
-	<h3>Teaching Positions</h3>
-	<ul>
-		<li>Past:</li>
-		<ul>
-			<li>Graduate Assistant Teaching - MATH 267 (University Calculus II) - Fall 2024</li>
-			<li>Graduate Assistant Teaching - MATH 267 (University Calculus II) - Winter 2025</li>
-			<li>Graduate Assistant Teaching - MATH 318 (Introduction to Cryptography) - Winter 2025</li>
-			<li>Graduate Assistant Teaching - MATH 375 (Differential Equations for Engineers and Scientists) - Spring 2025</li>
-			<li>Graduate Assistant Teaching - MATH 275 (Calculus for Engineers and Scientists) - Fall 2025</li>
-			<li>Graduate Assistant Teaching - MATH 375 (Differential Equations for Engineers and Scientists) - Fall 2025</li>
-			<li>Graduate Assistant Teaching - MATH 367 (University Calculus III) - Winter 2026</li>
-			<li>Graduate Assistant Teaching - MATH 391 (Numerical Analysis I) - Winter 2026</li>
-			<li>Graduate Assistant Teaching - MATH 375 (Differential Equations for Engineers and Scientists) - Spring 2026</li>
-		</ul>
-		<ul>
-		</ul>
-		<li>Current:</li>
-		<ul>
-		</ul>
-	</ul>
-	<hr>
-	<p>Last modified: 2026-07-07</p>
     </body>
+	<footer>
+	  <small id="last-updated"></small>
+	</footer>
+
+	<script>
+	  const modified = new Date(document.lastModified);
+
+	  document.getElementById("last-updated").textContent =
+	    `Last updated ${modified.toLocaleDateString("en-CA", {
+	      year: "numeric",
+	      month: "long",
+	      day: "numeric"
+	    })}`;
+	</script>
 </html>

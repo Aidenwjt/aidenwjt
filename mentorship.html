@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+    <head>
+        <meta charset="utf-8">
+        <meta name="author" content="Aiden Taylor">
+        <title>Aiden Taylor</title>
+	<link rel="stylesheet" href="styles.css">
+	<div class="site-nav" aria-label="Main navigation">
+		<a href="index.html">&lt;Home&gt;</a>
+		<a href="research.html">&lt;Research&gt;</a>
+		<a href="publications.html">&lt;Publications&gt;</a>
+		<a href="talks.html">&lt;Talks and Presentations&gt;</a>
+		<a href="teaching.html">&lt;Teaching&gt;</a>
+		<a href="mentorship.html">&lt;Mentorship Projects&gt;</a>
+	</div>
+    </head>
+    <body>
+	<hr>
+	<h1>Mentorship Projects</h1>
+	<cite>Under construction...</cite>
+	<hr>
+    </body>
+	<footer>
+	  <small id="last-updated"></small>
+	</footer>
+
+	<script>
+	  const modified = new Date(document.lastModified);
+
+	  document.getElementById("last-updated").textContent =
+	    `Last updated ${modified.toLocaleDateString("en-CA", {
+	      year: "numeric",
+	      month: "long",
+	      day: "numeric"
+	    })}`;
+	</script>
+</html>
