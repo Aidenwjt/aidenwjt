@@ -17,25 +17,60 @@
     <body>
 	<hr>
 	<section class="home-intro">
-	  <img
-	    class="home-portrait"
-	    src="pics/Blarney.jpg"
-	  >
-
+		<div class="home-carousel" aria-label="Profile photos">
+		  <div class="home-carousel-frame">
+		    <img src="pics/Whiskey_Museum.jpg" alt="">
+		    <img src="pics/Blarney.jpg" alt="" hidden>
+		    <img src="pics/Edinburgh.jpg" alt="" hidden>
+		    <img src="pics/Storehouse.jpg" alt="" hidden>
+			<button type="button" class="carousel-arrow carousel-prev"
+				aria-label="Previous photo">&#10094;</button>
+			<button type="button" class="carousel-arrow carousel-next"
+				aria-label="Next photo">&#10095;</button>
+		  </div>
+		</div>
 	  <div class="home-info">
-	<h1>Aiden Taylor</h1>
-		<p>M.Sc. student at the <a href="https://www.ucalgary.ca/" target="_blank">University of Calgary</a> studying Mathematics and holding a B.Sc. in Computer Science.</p>
-	<ul>
-		<li>Email: <a href="mailto:aiden.taylor1@ucalgary.ca" target="_blank">aiden.taylor1@ucalgary.ca</a></li>
-		<li>Office: MS372</li>
-		<li>Curriculum Vitae: <a href="./cv.pdf" target="_blank">./cv.pdf</a></li>
-		<li>UCalgary Profile: <a href="https://profiles.ucalgary.ca/aiden-taylor" target="_blank">https://profiles.ucalgary.ca/aiden-taylor</a></li>
-		<li>GitHub: <a href="https://github.com/Aidenwjt" target="_blank">https://github.com/Aidenwjt</a></li>
-	</ul>
+		<h1>Aiden Taylor</h1>
+			<p>M.Sc. student at the <a href="https://www.ucalgary.ca/" target="_blank">University of Calgary</a> studying Mathematics and holding a B.Sc. in Computer Science.</p>
+		<ul>
+			<li>Email: <a href="mailto:aiden.taylor1@ucalgary.ca" target="_blank">aiden.taylor1@ucalgary.ca</a></li>
+			<li>Office: MS372</li>
+			<li>Curriculum Vitae: <a href="./cv.pdf" target="_blank">./cv.pdf</a></li>
+			<li>UCalgary Profile: <a href="https://profiles.ucalgary.ca/aiden-taylor" target="_blank">https://profiles.ucalgary.ca/aiden-taylor</a></li>
+			<li>GitHub: <a href="https://github.com/Aidenwjt" target="_blank">https://github.com/Aidenwjt</a></li>
+		</ul>
 	  </div>
 	</section>
 	<hr>
-    </body>
+    <script>
+	  const photos = document.querySelectorAll(".home-carousel-frame img");
+	  const previousButton = document.querySelector(".carousel-prev");
+	  const nextButton = document.querySelector(".carousel-next");
+	  const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
+
+	  let current = 0;
+
+	  function changePhoto(direction) {
+	    photos[current].hidden = true;
+	    current = (current + direction + photos.length) % photos.length;
+	    photos[current].hidden = false;
+	  }
+
+	  const timer = reducedMotion.matches
+	    ? null
+	    : setInterval(() => changePhoto(1), 8000);
+
+	  previousButton.addEventListener("click", () => {
+	    clearInterval(timer);
+	    changePhoto(-1);
+	  });
+
+	  nextButton.addEventListener("click", () => {
+	    clearInterval(timer);
+	    changePhoto(1);
+	  });
+	</script>
+	</body>
 	<footer>
 	  <small id="last-updated"></small>
 	</footer>
